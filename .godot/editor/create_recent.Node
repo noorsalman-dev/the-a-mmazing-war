@@ -1,0 +1,14 @@
+AnimationPlayer
+Timer
+AnimationTree
+Label
+Camera2D
+CollisionShape2D
+Area2D
+ProgressBar
+AnimatedSprite2D
+Node
+Sprite2D
+Node2D
+TileMap
+CharacterBody2D
